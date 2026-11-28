@@ -1,0 +1,5 @@
+# Optional. Generate a new 32-byte hex key for this environment.
+# CATALOG_KEY_ENCRYPTION=
+
+# Optional. Server-side perek.us API key.
+# PEREK_API_KEY=

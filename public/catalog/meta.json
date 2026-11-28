@@ -1,0 +1,37 @@
+{
+  "count": 24740,
+  "source": "Open Food Facts contributors",
+  "dataset": "https://huggingface.co/datasets/openfoodfacts/product-database",
+  "snapshotUpdated": "2026-11-28T11:22:14Z",
+  "revision": "627e8addc608204a334d77d26462b9133598bca0",
+  "license": "Open Database License (ODbL) 1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "sourcePage": "https://world.openfoodfacts.org/product/{code}",
+  "fields": [
+    "barcode",
+    "name",
+    "brand",
+    "kcal",
+    "proteins",
+    "fat",
+    "carbohydrates",
+    "unit (optional: мл or ?)"
+  ],
+  "notes": "Выборка по рынку России, русскому названию/языку или российскому диапазону EAN-13 с кириллическим названием. Сохранены названия и четыре численных показателя на 100 единиц продукта. Энергия переведена из кДж, если указана только в кДж. Снимок базы доступен по ODbL 1.0.",
+  "unitCounts": {
+    "?": 1598,
+    "г": 22854,
+    "мл": 288
+  },
+  "units": {
+    "absent": "100 г",
+    "мл": "100 мл",
+    "?": "Сверьте основу КБЖУ на упаковке. Она неизвестна, противоречива или вызывает сомнение."
+  },
+  "unitMethod": "Основа взята из nutrition_data_per и меток OFF en:nutrition-data-per-100g/100ml. Для данных на порцию при отсутствии основания на 100 г/мл использована однозначная масса или объём явно заданной пищевой порции (serving_size). Поле объёма или веса упаковки не используется. При противоречии, отсутствии определённой основы, а также при жирности от 95 г на 100 мл выводится «?». Две основы для масел проверены по опубликованной маркировке, штрихкоды и ссылки указаны в unitCorrections.",
+  "unitCorrections": {
+    "4604075031257": "https://rskrf.ru/goods/maslo-podsolnechnoe-rafinirovannoe-dezodorirovannoe-vymorozhennoe-pervyy-sort-miladora-/",
+    "4607083550482": "https://rskrf.ru/goods/maslo-podsolnechnoe-rafinirovannoe-dezodorirovannoe-pervyy-sort-oleyna/"
+  },
+  "unitDocs": "https://openfoodfacts.github.io/openfoodfacts-server/dev/ref-perl-pod/ProductOpener/Nutrition.html"
+}
